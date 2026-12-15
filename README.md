@@ -1,18 +1,26 @@
-# 💫 About Me:
-🚀 About Me<br><br>Hi 👋, I'm G. Nemi Chakrawarty !
-<br><br>📈 Data Enthusiast passionate about the world of data Engineering.
-<br>🌱 I’m currently working on AWS cloud based Data Engineering project (self learn) 
-<br>💬 Ask me about var topics = [ "SQL", "python","Databricks", "AWS", "ETL", "Data Piplines", "Data warehousing", "Data Formats ", "transformation logic"]
-<br><br>🔭 Join the thrilling journey where raw data transforms into proper structured data ready to be used in for upscaling the business decisions and let's illuminate the path forward together!
+[README.md](https://github.com/user-attachments/files/36364233/README.md)
+<div align="center">
 
-# 💻 Tech Stack:
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Pandas](https://img.shields.io/badge/Pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-%23FF3621.svg?style=for-the-badge&logo=databricks&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=nemi016&theme=darcula&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=nemi016&theme=darcula&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=nemi016&theme=darcula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<img src="assets/hero.svg" width="100%" alt="Ganji Nemi Chakrawarty, Aspiring Data Engineer" />
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gnemichakrawarty-3B82F6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0E14)](https://www.linkedin.com/in/gnemichakrawarty)
+[![GitHub followers](https://img.shields.io/github/followers/Nemi016?style=for-the-badge&logo=github&color=3B82F6&labelColor=0A0E14)](https://github.com/Nemi016)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="assets/toolkit.svg" width="100%" alt="Toolkit" />
+<img src="assets/impact.svg" width="100%" alt="Impact" />
+<img src="assets/timeline.svg" width="100%" alt="Experience timeline" />
+<img src="assets/project.svg" width="100%" alt="Featured project" />
+
+## 🦉 Streak Tracker
+
+<img src="assets/owl.svg" width="120" alt="Owl" align="middle" />
+<img src="https://streak-stats.demolab.com/?user=Nemi016&theme=dark&background=0A0E14&border=1E3A8A&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&currStreakNum=FFFFFF&sideLabels=93C5FD&sideNums=FFFFFF&dates=64748B" alt="Contribution streak" align="middle" />
+
+## 📊 Activity & Stats
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Nemi016&show_icons=true&hide_border=false&border_color=1E3A8A&bg_color=0A0E14&title_color=3B82F6&icon_color=60A5FA&text_color=C9D1D9" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nemi016&layout=compact&hide_border=false&border_color=1E3A8A&bg_color=0A0E14&title_color=3B82F6&text_color=C9D1D9" alt="Top languages" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nemi016&bg_color=0A0E14&color=93C5FD&line=3B82F6&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true" alt="Contribution graph" width="95%" />
+
+</div>
