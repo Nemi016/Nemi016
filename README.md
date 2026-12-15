@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Ganji Nemi Chakrawarty, Aspiring Data Engineer" />
+<img src="hero.svg" width="100%" alt="Ganji Nemi Chakrawarty, Aspiring Data Engineer" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gnemichakrawarty-3B82F6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0E14)](https://www.linkedin.com/in/gnemichakrawarty)
 [![GitHub followers](https://img.shields.io/github/followers/Nemi016?style=for-the-badge&logo=github&color=3B82F6&labelColor=0A0E14)](https://github.com/Nemi016)
 
-<img src="assets/toolkit.svg" width="100%" alt="Toolkit" />
-<img src="assets/impact.svg" width="100%" alt="Impact" />
-<img src="assets/timeline.svg" width="100%" alt="Experience timeline" />
-<img src="assets/project.svg" width="100%" alt="Featured project" />
+<img src="toolkit.svg" width="100%" alt="Toolkit" />
+<img src="impact.svg" width="100%" alt="Impact" />
+<img src="timeline.svg" width="100%" alt="Experience timeline" />
+<img src="project.svg" width="100%" alt="Featured project" />
 
 ## 🦉 Streak Tracker
 
-<img src="assets/owl.svg" width="120" alt="Owl" align="middle" />
+<img src="owl.svg" width="120" alt="Owl" align="middle" />
 <img src="https://streak-stats.demolab.com/?user=Nemi016&theme=dark&background=0A0E14&border=1E3A8A&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&currStreakNum=FFFFFF&sideLabels=93C5FD&sideNums=FFFFFF&dates=64748B" alt="Contribution streak" align="middle" />
 
 ## 📊 Activity & Stats
